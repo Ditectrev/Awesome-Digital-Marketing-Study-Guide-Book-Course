@@ -1558,6 +1558,12 @@ Paid promotional content on social media platforms, leveraging detailed targetin
 
 - **Shopping Ads**: Product catalogs with direct purchase options
 
+**Practice: Review a single-image Facebook feed ad.**
+
+1. Choose a fictional product and draft two headlines for the same audience. Keep the image, offer, and CTA the same.
+2. Preview both versions with the [free Facebook Ad Mockup Generator](https://digitalscholar.in/fb-ads-mockup/1/mockup-generator/index.html) and export them for peer review.
+3. Ask which headline makes the offer easier to understand at a glance. Before publishing a real campaign, check the final creative in the platform’s placement preview.
+
 #### Display Advertising
 
 Visual advertisements placed on websites, apps, and other digital properties.
